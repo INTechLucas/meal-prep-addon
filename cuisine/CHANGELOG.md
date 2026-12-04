@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.8
+- Liste envoyée vers Home Assistant (widget téléphone) découpée par rayon, dans l'ordre de l'onglet
+  Courses : une ligne de titre « ── RAYON ── » avant les articles de chaque rayon, articles libres sous
+  « Divers ». Les titres sont remplacés avec le reste à chaque envoi.
+- Erreur d'envoi plus explicite : le message de Home Assistant est repris (ex. liste qui n'accepte pas
+  de description, comme la « Shopping list » native ; utiliser une liste Local To-do).
+
 ## 0.2.7
 - Repas hors plan : choix de qui l'a mangé (les deux, Anaïs ou Lucas).
 - Repas fait : bouton « Modifier » pour corriger après coup les quantités, ajouter ou retirer un
